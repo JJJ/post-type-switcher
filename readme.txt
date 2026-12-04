@@ -10,7 +10,7 @@ Tags:              post, page, type, types, post type
 Requires PHP:      8.0
 Requires at least: 6.6
 Tested up to:      7.2
-Stable tag:        4.1.1
+Stable tag:        4.1.2
 
 A simple way to change a post's type in WordPress
 
@@ -93,6 +93,11 @@ Use [GitHub Discussions](https://github.com/JJJ/post-type-switcher/discussions) 
 3. "Post Type" chooser in the Block Editor.
 
 == Changelog ==
+
+= 4.1.2 =
+* Restore Attachment as a source post type while keeping it excluded from target lists.
+* Keep WPML attachment switches consistent.
+* Declare compatibility with WordPress 7.2.
 
 = 4.1.1 =
 * Restore the Block Editor interface by declaring all required WordPress script dependencies

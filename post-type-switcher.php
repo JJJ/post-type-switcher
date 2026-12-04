@@ -18,7 +18,7 @@
  * Text Domain:       post-type-switcher
  * Requires at least: 6.6
  * Requires PHP:      8.0
- * Version:           4.1.1
+ * Version:           4.1.2
  */
 
 // Exit if accessed directly
