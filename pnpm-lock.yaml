@@ -9,8 +9,8 @@ importers:
   .:
     devDependencies:
       '@wordpress/scripts':
-        specifier: ^37.0.0
-        version: 37.0.0(@playwright/test@1.64.1)(@types/node@24.0.15)(@typescript-eslint/eslint-plugin@8.72.1(@typescript-eslint/parser@8.72.1(eslint@10.12.0(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3))(eslint@10.12.0(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3))(@typescript-eslint/parser@8.72.1(eslint@10.12.0(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3))(csso@5.0.5)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2)(svgo@3.3.5)(type-fest@5.10.0)(typescript@6.0.3)
+        specifier: ^37.3.0
+        version: 37.3.0(@playwright/test@1.64.1)(@types/node@24.0.15)(@typescript-eslint/eslint-plugin@8.72.1(@typescript-eslint/parser@8.72.1(eslint@10.12.0(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3))(eslint@10.12.0(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3))(@typescript-eslint/parser@8.72.1(eslint@10.12.0(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3))(@wordpress/theme@5.1.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(csso@5.0.5)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2)(svgo@3.3.5)(type-fest@5.10.0)(typescript@6.0.3)
 
 packages:
 
@@ -1698,16 +1698,16 @@ packages:
       webpack-dev-server:
         optional: true
 
-  '@wordpress/babel-preset-default@10.0.0':
-    resolution: {integrity: sha512-mXxwcIfEuj10SnofavV13/0NshtkrI+d1S/vSWrtgU5ibj+ejcvAXBiqIPBsb3RZDZwipTbRJV+VbyBjaf4IrQ==}
+  '@wordpress/babel-preset-default@10.3.0':
+    resolution: {integrity: sha512-SJ9+M8Uxz2oRrVf1ne6OyRD42YTuT+ZDvRaXjhQIg4X6szD3pAZnbqgxwgxWcmmS2u3dtqlDAJHtkdqT8QPDBQ==}
     engines: {node: '>=22.13.0'}
 
-  '@wordpress/browserslist-config@7.0.0':
-    resolution: {integrity: sha512-eZ2yaOBprRNppFNN/qubJ7C2nOX6llR+IeQ5jQC1665sFcOkZes+hLwpbKsZNcmL26ge+77vdQ0f/Ur67rgkgw==}
+  '@wordpress/browserslist-config@7.3.0':
+    resolution: {integrity: sha512-HnI2cqtv4CaY9CYtmUba0YKKtiq7pNzYdMdm50S49wrTQyrYa7wGIhb51S/wu11pc+FaKve+sTFKT4mDfSCF3g==}
     engines: {node: '>=22.13.0'}
 
-  '@wordpress/compose@9.0.0':
-    resolution: {integrity: sha512-xP7EDOTyJrc5fC48Zh/u9Hvu+eHvKlU+qn5OyDQi1ahmg5GqNq3UAaODnsgeLyggGgWtmJhbzgN0qIJvhn52Sw==}
+  '@wordpress/compose@9.3.0':
+    resolution: {integrity: sha512-s4kviSiFRkE0VBYcj5uBlbiueJUuOsAg3EYbDCUxobmgGzKtKKA01A+y+2era3k04JswF6sW099i/041n6x/tQ==}
     engines: {node: '>=22.13.0'}
     peerDependencies:
       '@types/react': ^18 || ^19
@@ -1720,22 +1720,22 @@ packages:
       '@types/react-dom':
         optional: true
 
-  '@wordpress/dependency-extraction-webpack-plugin@7.0.0':
-    resolution: {integrity: sha512-SYzb/CWt8VfGGMwGb7UVjBV8qGBkY6PqybUWFtn581lx/KMJANwswLPTWA/QOhog0NSDynscpQuOPibQ5ULceQ==}
+  '@wordpress/dependency-extraction-webpack-plugin@7.3.0':
+    resolution: {integrity: sha512-lIsxybDLg7q8JuOPnOJ3+YEyQA8fLxRey7eX7MBzhDUo7sbbqecqvf4J9jRUOC/yn173SX9PS0EybRVQy3GrMQ==}
     engines: {node: '>=22.13.0'}
     peerDependencies:
       webpack: ^5.0.0
 
-  '@wordpress/deprecated@5.0.0':
-    resolution: {integrity: sha512-PZjrzeX15ZNIDvcBzOXnXF/FpKNwZgz23hQ+xpcmRBjZKCyT6YoxC45O3jFIGyZZtBwxoxCYQPBkCjRuKbVcpg==}
+  '@wordpress/deprecated@5.3.0':
+    resolution: {integrity: sha512-MOyIrKkniFvWx4Qz1QmVqjlpXvNqIwnSEnItXrWFMuPr/GHBp023q56E4YrSqB91k4ITWc4tnpZJAO6to0d8GQ==}
     engines: {node: '>=22.13.0'}
 
-  '@wordpress/dom@5.0.0':
-    resolution: {integrity: sha512-jKRFuQgNuAbFhiIU/b1xQl00rEphMdBQal6pmiN/pDVfIR1idZFaaI8K+eH/Gqn+yb/q20YIqPLM1+SXR4xy8w==}
+  '@wordpress/dom@5.3.0':
+    resolution: {integrity: sha512-hHMOZwSqHo3TI73EemANtYQ9oqbyJx8PoC7HVowvHuAkgqyHl1McguYBeR+REbdJWGwKJbn/FciA4OWkND1OSw==}
     engines: {node: '>=22.13.0'}
 
-  '@wordpress/e2e-test-utils-playwright@3.1.0':
-    resolution: {integrity: sha512-ybc60l3g1syfpVJ7L/zOculIYBsfVfwsWOAn/bm4vN4+irRT6jJ/11bbPhclb9yjDyGatn+aHw89OhhHLjz8mQ==}
+  '@wordpress/e2e-test-utils-playwright@3.4.0':
+    resolution: {integrity: sha512-b0djfxUsXQnPxZJ05TQ7Yxicg8GN7gDX952oXZddzoUdGDGpTrioJtBqD+7DPnXB/elxsFh3l1ujjVnga/e9MQ==}
     engines: {node: '>=22.19.0'}
     peerDependencies:
       '@playwright/test': '>=1'
@@ -1744,8 +1744,8 @@ packages:
       '@types/node':
         optional: true
 
-  '@wordpress/element@10.0.0':
-    resolution: {integrity: sha512-gv3cZ3O2j4y7qUUBo/h1Ni9OxG6ak78+D0YhggMsGyIPavT4CpJtRyMbarhENJ7K1MM9JzpuecdlMID8Cfd51Q==}
+  '@wordpress/element@10.3.0':
+    resolution: {integrity: sha512-Acwh7xrUrb1ejF+ww3Tmuw39CJ2g2/K4FeG1O6n+YcgqlV9MFAaBuah9TF7UQe9P3KyWluCQIXbDSLPf8cNkeg==}
     engines: {node: '>=22.13.0'}
     peerDependencies:
       '@types/react': ^18 || ^19
@@ -1758,12 +1758,12 @@ packages:
       '@types/react-dom':
         optional: true
 
-  '@wordpress/escape-html@4.0.0':
-    resolution: {integrity: sha512-fWEvTJvNyPUSAXz3pMETrt1DHKaQ9CJVirhuBqb1xuZmIdRY4AlsjLgayd+lUSTkTU+0gRIPu1TDdU5/6Ue2Nw==}
+  '@wordpress/escape-html@4.3.0':
+    resolution: {integrity: sha512-HuW1nxRSIHG+Go3P0AwWIUkPyMaO0xijBEkr0TA5lUlTqnX2fdElKTWSj2SwGkKcPjAYdaxOjzRlsoFwE6H9/w==}
     engines: {node: '>=22.13.0'}
 
-  '@wordpress/eslint-plugin@28.0.0':
-    resolution: {integrity: sha512-VRFrez67J9HWGR4s149A3ZG1ynY9uEczmuR7SFXzlcUn3itlo5ood42pv1dgTZK3eqJo3l5tdK3hD94W+ZEq8w==}
+  '@wordpress/eslint-plugin@29.0.0':
+    resolution: {integrity: sha512-yH14bWFDVxe8WvbGlAP/3MQMg2O6NyyAcnZQANofCRmAQ/P0ZEqzXUfrOUJcCB/J192j6Zo4D4pX0/eG2o1Gcg==}
     engines: {node: '>=22.13.0'}
     peerDependencies:
       eslint: ^9.0.0 || ^10.0.0
@@ -1775,21 +1775,21 @@ packages:
       typescript:
         optional: true
 
-  '@wordpress/hooks@5.0.0':
-    resolution: {integrity: sha512-jA2hDMNr2Ky/D14s8K+TQ/ZI125icjZfTPZYcsgEHM6mTtSJY2dhcmp9+tfSrcnY+M17svzplIxXma+bpBzcFg==}
+  '@wordpress/hooks@5.3.0':
+    resolution: {integrity: sha512-qeh1gFVg1jS4/XVnQeUDSPwBDmMYpDzYDJ9r4PwUbabwmk+Ng2uMwuD08VeMiGobdC/de2uyJJNaDn003i1TFQ==}
     engines: {node: '>=22.13.0'}
 
-  '@wordpress/i18n@7.0.0':
-    resolution: {integrity: sha512-xk7qKLDB08c3LDUtThfmuumq//354bXLGRrPWfC1gmwPMNJPRC7ggwtSFxzH+ImdssxIKk8NaG4H3yF5WJoS5w==}
+  '@wordpress/i18n@7.3.0':
+    resolution: {integrity: sha512-c522e+jsjnuT0RWwb+m854H6/oQIDY1QGXBoXuxh9ROiiiSTiMtp24Ebk5AggWRSk1BXwSIdHU67YDj+awlJTw==}
     engines: {node: '>=22.13.0'}
     hasBin: true
 
-  '@wordpress/is-shallow-equal@6.0.0':
-    resolution: {integrity: sha512-KMEZTCaXWp5udPNdPc8lEky3AEhKnUej0aKfjV38Ggox2e87SDXALt3DdMhydO//2xlXZXfGtYtBJ0qk9LpnLQ==}
+  '@wordpress/is-shallow-equal@6.3.0':
+    resolution: {integrity: sha512-dsS/SnO3L6hmEQpKiafn5Ntj9m9T36X9b1jZQuUVN8JbxjB1oVc9RYFSdZnqgBrAdO50XZu3I0NO8TAp+hkxFw==}
     engines: {node: '>=22.13.0'}
 
-  '@wordpress/keycodes@5.0.0':
-    resolution: {integrity: sha512-15T931kJjj90KlDcsXKaGucK+iyqY9CftR7tXO60m8T8gDC2GVuUWMIX3Sq9+4fsahABuqoUd+QTiW4xSDlpCg==}
+  '@wordpress/keycodes@5.3.0':
+    resolution: {integrity: sha512-+gEbaQB5iCH+ABmRKz3djSbc5ckDmfFSneQaJ7P5NCdssMQ3PXch7IeY1lO+rXEJME/CTxxBg1IvFXVtotenVg==}
     engines: {node: '>=22.13.0'}
     peerDependencies:
       '@types/react': ^18 || ^19
@@ -1797,34 +1797,34 @@ packages:
       '@types/react':
         optional: true
 
-  '@wordpress/npm-package-json-lint-config@6.0.0':
-    resolution: {integrity: sha512-h0VN1RW3OqsreiFrJ13FD/jFX9b+VHerfWNED/OUUSi17pmVgik47niTfth1/xpotL+kz2RuBopb9oV+HpKcQQ==}
+  '@wordpress/npm-package-json-lint-config@6.3.0':
+    resolution: {integrity: sha512-/UwnYFgKbeV2nuO4vvYz0mkA4e3/GWzaKoHYEO9xw/9eDL7qO123tkt1fuzARuY+C+onBpbpWx6R/A/yTnvQ8Q==}
     engines: {node: '>=22.13.0'}
     peerDependencies:
       npm-package-json-lint: '>=6.0.0'
 
-  '@wordpress/postcss-plugins-preset@6.0.0':
-    resolution: {integrity: sha512-Z8PLYiY32e0k7xQz0Fc7K30PcOIFvaoc9JduPMQMCfmukJKFMaRYxqyJZNdva7fPu18vUl9dFpB6ZP/+C5aZYQ==}
+  '@wordpress/postcss-plugins-preset@6.3.0':
+    resolution: {integrity: sha512-lRk5iG6dBixLUposN2NTRyc6WJBuI8Pzljo8WA03pPl9AjI9UR7ZK2mEpTkLn52Xr1ef3acPUk4pS9kEV47ugw==}
     engines: {node: '>=22.13.0'}
     peerDependencies:
       postcss: ^8.0.0
 
-  '@wordpress/prettier-config@5.0.0':
-    resolution: {integrity: sha512-uQ3rtrqt8yvUHFN9Xcxuw7EfSw4ArMkwFxtz2RHZM2Sis9jzB7xk0FcK/iWE55q0WWSjmFGWoNVpOEQoSE7ocQ==}
+  '@wordpress/prettier-config@5.3.0':
+    resolution: {integrity: sha512-nvc5CbecNYjzuh9fy2eL7phmwBmw3YVsb8tl5yCXw0k2+Uvcz+RKx0RQsGQZOU7OQ/73a/93i6fcKGKUOZFcVw==}
     engines: {node: '>=22.13.0'}
     peerDependencies:
       prettier: '>=3'
 
-  '@wordpress/priority-queue@4.0.0':
-    resolution: {integrity: sha512-YXEwn7xtr4bUts2IOPREjlWYa3n/ba7ndLCqFN3ofeRvvr2ZVCI1WP20v7a+CQZi+n9FS7fy+lYqx3wnTYtGzg==}
+  '@wordpress/priority-queue@4.3.0':
+    resolution: {integrity: sha512-du8JZOuLXNpZ5PclGc455gWKED5EY9VprUf7fSH2UsdlB2zAa0uwp4n+5R4v+iMXCMbnJnr2XUU9b6uTPenYRw==}
     engines: {node: '>=22.13.0'}
 
-  '@wordpress/private-apis@3.0.0':
-    resolution: {integrity: sha512-IDXGi2VWfjUFwBTDtWj7/FMY240JpqraxFEIaXIeD3KFumX8lQuAYvE9gU8GcNBt/NlXZCDEmNioxCbAZN+jiA==}
+  '@wordpress/private-apis@3.3.0':
+    resolution: {integrity: sha512-FQVZ5CbN4B3FxyUrC0bxYFOABVcaimaNlSi87PfvetdVLGiqxs73T8WWP3PGmLiDOdlUzdMmZnWiWyObayaORw==}
     engines: {node: '>=22.13.0'}
 
-  '@wordpress/scripts@37.0.0':
-    resolution: {integrity: sha512-/a01kTH8lqAPzO6AhZRBiFpWcDorZs32U07YdkNhV7UOQAhWrBAWBOXPsLBcCh7NRt603C/hYOea8YcIqPpbZA==}
+  '@wordpress/scripts@37.3.0':
+    resolution: {integrity: sha512-l+N3HV9rfAYHoLBApDCHpRu/87FCOCu94xyPACRpPof+8t/cgbfQw6TLFj6ZJLK9TLgIIV0sgZ1qnH32cbrtrA==}
     engines: {node: ^22.22.2 || ^24.15.0 || >=26.0.0}
     hasBin: true
     peerDependencies:
@@ -1847,31 +1847,33 @@ packages:
       vitest:
         optional: true
 
-  '@wordpress/style-runtime@0.14.0':
-    resolution: {integrity: sha512-cWk3G7Pe6Wo9uMpaPAbrhsPJAmkShPn3LLc8vkte1ZQ7ls1M+e6m78KQxd0HYy4ty2nbGGlhnHE7ISxQzGhrsQ==}
+  '@wordpress/style-runtime@0.17.0':
+    resolution: {integrity: sha512-y613h7n3msu4PeaR+FJHq8kXx3o/wLdn/ECM5SAGIBWxAuB7BLrU8pzPPuzE+v8GrcVKwNOVfIyuwPHbhUjgaQ==}
     engines: {node: '>=22.13.0'}
 
-  '@wordpress/stylelint-config@27.0.0':
-    resolution: {integrity: sha512-NvLTijt+fZR2/0T3EwH5cswLdpuo/On1B+BQlkkuQ3HsNrwWLTEvwboaOqzJUwFs/owB9+AO11Ocaayexesalw==}
+  '@wordpress/stylelint-config@27.3.0':
+    resolution: {integrity: sha512-S4B31U+8pYoZeiSKW1kTc8wLBqNJvYid3C5GPJ4aw6vd7tSkZBlOnvWax0KfKazRO0BMVD9oCg6jn/jYJS8XZw==}
     engines: {node: '>=22.13.0'}
     peerDependencies:
+      '@wordpress/theme': ^3.0.0 || ^4.0.0 || ^5.0.0
       stylelint: ^17.14.1
       stylelint-scss: ^7.2.0
+    peerDependenciesMeta:
+      '@wordpress/theme':
+        optional: true
 
-  '@wordpress/theme@3.0.0':
-    resolution: {integrity: sha512-m25ORtLD77WL40vG3Vt/0WKzg/liuiM2PGMNaDv4SDO1hZ7H0t+Lp8rfTlsYnBdI+iO8+juICyK4OiVRde1I0Q==}
+  '@wordpress/theme-build-tools@1.2.0':
+    resolution: {integrity: sha512-2z+VvA+9WOxWHtsa5HIibD3WjEFN/42HG9/0YPzlOpKzOWYSssILUFP6n36UFuivSrT4jhwKxfnPVy09pssfSA==}
     engines: {node: '>=22.13.0'}
     peerDependencies:
-      '@types/react': ^18 || ^19
+      '@wordpress/theme': ^3.0.0 || ^4.0.0 || ^5.0.0
       esbuild: '>=0.27.2 <1.0.0'
       lightningcss: '>=1.33.0 <2.0.0'
       postcss: ^8.0.0
-      react: ^18 || ^19
-      react-dom: ^18 || ^19
       stylelint: ^16 || ^17
       vite: ^7 || ^8
     peerDependenciesMeta:
-      '@types/react':
+      '@wordpress/theme':
         optional: true
       esbuild:
         optional: true
@@ -1879,21 +1881,32 @@ packages:
         optional: true
       postcss:
         optional: true
-      react:
-        optional: true
-      react-dom:
-        optional: true
       stylelint:
         optional: true
       vite:
         optional: true
 
-  '@wordpress/undo-manager@2.0.0':
-    resolution: {integrity: sha512-OQfGPUBz79/NKkkBvF5L/k1DmxuCQGYvczA/BOef+ECCCnjpIXF6HS1txpULozI5owejQDDjhZp25bq25jF5Vg==}
+  '@wordpress/theme@5.1.0':
+    resolution: {integrity: sha512-dVuu4HVQWVir/99Z61+SzoI4adegKRD0456Ep3y3SuP0l8jbhorZUqWnpG52q+b9dO6oDbceGADQQ4s/XYpmaA==}
+    engines: {node: '>=22.13.0'}
+    peerDependencies:
+      '@types/react': ^18 || ^19
+      react: ^18 || ^19
+      react-dom: ^18 || ^19
+    peerDependenciesMeta:
+      '@types/react':
+        optional: true
+      react:
+        optional: true
+      react-dom:
+        optional: true
+
+  '@wordpress/undo-manager@2.3.0':
+    resolution: {integrity: sha512-xX9R9sH+LHLqpFQ3jhIFLDo+Yb1SDOfjzXzs3pKA1Y3jt0aMl7Ixd6cW8Vlk6VWiqtCD8kwJFFq5s9TakizHxQ==}
     engines: {node: '>=22.13.0'}
 
-  '@wordpress/warning@4.0.0':
-    resolution: {integrity: sha512-qhAwfjMUYT1TfyMlrkO4i1IbcqfjfjLBFepXSRvMUhNbL8CRRu3cgjdZNCf82FkvUwmuCEuMsrmGisxu4CGr1A==}
+  '@wordpress/warning@4.3.0':
+    resolution: {integrity: sha512-yWvlYyq7npJ+rRFCBYpKDVgBsWE9h1he0ZrhLCZDW3GEIw9kYrKNPuGqRdDlcQ0WAaFyeAdj0w2cTJcwBricMw==}
     engines: {node: '>=22.13.0'}
 
   '@xtuc/ieee754@1.2.0':
@@ -2006,10 +2019,6 @@ packages:
   array-union@2.1.0:
     resolution: {integrity: sha512-HGyxoOTYUyCM6stUe6EJgnd4EoewAI7zMdfqO+kGjnlZmBDz/cR5pf8r/cR4Wq60sL/p0IkcjUEEPwS3GFrIyw==}
     engines: {node: '>=8'}
-
-  array-union@3.0.1:
-    resolution: {integrity: sha512-1OvF9IbWwaeiM9VhzYXVQacMibxpXOMYVNIvMtKRyX9SImBXpKcFr8XvFDeEslCyuH/t6KRt7HEO94AlP8Iatw==}
-    engines: {node: '>=12'}
 
   array.prototype.findlast@1.2.5:
     resolution: {integrity: sha512-CVvd6FHg1Z3POpBLxO6E6zr+rSKEQ9L6rZHAaY7lLfhKsWYUBBOuMs0e9o24oopj6H+geRCX0YJ+TJLBK2eHyQ==}
@@ -2339,9 +2348,9 @@ packages:
     resolution: {integrity: sha512-yki5XnKuf750l50uGTllt6kKILY4nQ1eNIQatoXEByZ5dWgnKqbnqmTrBE5B4N7lrMJKQ2ytWMiTO2o0v6Ew/w==}
     engines: {node: '>= 0.6'}
 
-  copy-webpack-plugin@10.2.4:
-    resolution: {integrity: sha512-xFVltahqlsRcyyJqQbDY6EYTtyQZF9rf+JPjwHObLdPFMEISqkFkr7mFoVOC6BfYS/dNThyoQKvziugm+OnwBg==}
-    engines: {node: '>= 12.20.0'}
+  copy-webpack-plugin@14.0.0:
+    resolution: {integrity: sha512-3JLW90aBGeaTLpM7mYQKpnVdgsUZRExY55giiZgLuX/xTQRUs1dOCwbBnWnvY6Q6rfZoXMNwzOQJCSZPppfqXA==}
+    engines: {node: '>= 20.9.0'}
     peerDependencies:
       webpack: ^5.1.0
 
@@ -3085,10 +3094,6 @@ packages:
   globby@11.1.0:
     resolution: {integrity: sha512-jhIXaOzy1sb8IyocaruWSn1TjmnBVs8Ayhcy83rmxNJ8q2uWKCAj3CnJY+KpGSXCueAPc0i05kVvVKtP1t9S3g==}
     engines: {node: '>=10'}
-
-  globby@12.2.0:
-    resolution: {integrity: sha512-wiSuFQLZ+urS9x2gGPl1H5drc5twabmm4m2gTR27XDFyjUHJUNsS8o/2aKyIF6IoBaR630atdher0XJ5g6OMmA==}
-    engines: {node: ^12.20.0 || ^14.13.1 || >=16.0.0}
 
   globby@16.2.4:
     resolution: {integrity: sha512-c8B/VNLmxRcmqqenRA9t+9IyOjf9+V6lTxPaUJLqOCONdQkWZ0ETYgX0qbtJqPsgCNusT9MZ5Jeidw8Eb9tn2g==}
@@ -3956,8 +3961,8 @@ packages:
     resolution: {integrity: sha512-2eznPJP8z2BFLX50tf0LuODrpINqP1RVIm/CObbTcBRITQgmC/TjcREF1NeTBzIcR5XO/ukWo+YHOjBbFwIupg==}
     hasBin: true
 
-  nanoid@3.3.18:
-    resolution: {integrity: sha512-DTg4MJbGMWkfi6VZFdNt2/caMbQy4Ou+Op/hJQvGEWcnVfoA1QA+xzRKAzw9jD6+GVOOeYr/mIcuDSdug6F6+w==}
+  nanoid@3.3.20:
+    resolution: {integrity: sha512-uKdg2G3GNCKQn9byYOpxbGqrT2fGO5KRt5J/8b3pok8rT6qxGWF6hxMyJiEYtAf+FVyYuD9hRaDqX5uPFYJ4ZQ==}
     engines: {node: ^10 || ^12 || ^13.7 || ^14 || >=15.0.1}
     hasBin: true
 
@@ -4458,8 +4463,8 @@ packages:
   postcss-value-parser@4.2.0:
     resolution: {integrity: sha512-1NNCs6uurfkVbeXG4S8JFT9t19m45ICnif8zWLd5oPSZ50QnwMfK+H3jv408d4jw/7Bttv5axS5IiHoLaVNHeQ==}
 
-  postcss@8.5.26:
-    resolution: {integrity: sha512-u82N74LFzG8ca+dD8puPnplTXoGH4fTPpVGuIbt36G3qvNlkvfD0lEAZSxaly3KX8TS/L1A1gsCEmvKmBcVbkQ==}
+  postcss@8.5.34:
+    resolution: {integrity: sha512-P1Qzj0XXZjMda74C7qiVnBG90UKNbyNUAOeQRBW8X63RsIMV57gevRqjnkELdwtZ/S2/uQFksJhmwuN8xShLPw==}
     engines: {node: ^10 || ^12 || >=14}
 
   powershell-utils@0.2.1:
@@ -4514,9 +4519,6 @@ packages:
   quick-lru@4.0.1:
     resolution: {integrity: sha512-ARhCpm70fzdcvNQfPoy49IaanKkTlRWF2JMzqhcJbhSFRZv7nPTvZJdcY7301IPmvW+/p0RgIWnQDLJxifsQ7g==}
     engines: {node: '>=8'}
-
-  randombytes@2.1.0:
-    resolution: {integrity: sha512-vYl3iOX+4CKUWuxGi9Ukhie6fsqXqS9FE2Zaic4tNFD2N2QQaXOMFbuKK4QmDHC0JO6B1Zp41J0LpT0oR68amQ==}
 
   range-parser@1.3.0:
     resolution: {integrity: sha512-hek2mFQpPuI4E1BBKrSto+BU3e3x4xuarsbiwr3+lf7p44juvFMV0XFWQAP3xUyqXA4RrXLIoaSUGbSt056ZMw==}
@@ -4757,8 +4759,9 @@ packages:
     engines: {node: '>=20.0'}
     hasBin: true
 
-  serialize-javascript@6.0.2:
-    resolution: {integrity: sha512-Saa1xPByTTq2gdeFZYLLo+RFE35NHZkAbqZeWNd3BpzppeVisAqpDjcp8dyf6uIvEqJRd46jemmyA4iFIeVk8g==}
+  serialize-javascript@7.1.4:
+    resolution: {integrity: sha512-FqlEuoTq/zRmA4Lg6aOqyH3lCHbUtCB0bmHCeFniX2GBdDqMJM3FwdvEhlE5Pim1dlt2FfBdVPmUNNiGhhKqpw==}
+    engines: {node: '>=20.0.0'}
 
   serve-index@1.9.2:
     resolution: {integrity: sha512-KDj11HScOaLmrPxl70KYNW1PksP4Nb/CLL2yvC+Qd2kHMPEEpfc4Re2e4FOay+bC/+XQl/7zAcWON3JVo5v3KQ==}
@@ -4827,10 +4830,6 @@ packages:
     resolution: {integrity: sha512-g9Q1haeby36OSStwb4ntCGGGaKsaVSjQ68fBxoQcutl5fS1vuY18H3wSt3jFyFtrkx+Kz0V1G85A4MyAdDMi2Q==}
     engines: {node: '>=8'}
 
-  slash@4.0.0:
-    resolution: {integrity: sha512-3dOsAHXXUkQTpOYcoAxLIorMTp4gIQr5IW3iVb7A7lFIp0VHhnynm9izx6TssdrIcVIESAlVjtnO2K8bg+Coew==}
-    engines: {node: '>=12'}
-
   slash@5.1.0:
     resolution: {integrity: sha512-ZA6oR3T/pEyuqwMgAKT0/hAv8oAXckzbkmR0UkUosQ+Mc4RxGoJkRmwHgHufaenlyAgE1Mxgpdcrf75y6XcnDg==}
     engines: {node: '>=14.16'}
@@ -4849,6 +4848,10 @@ packages:
   source-map-js@1.2.2:
     resolution: {integrity: sha512-KGj/8Y43x35aZVDtt+J4mK1hoLGHULMYfSkODJNQjNDC3oW1PqPoxMwo0pLUsWM/UEGzON/NxeHywEfNXNP3Vw==}
     engines: {node: '>=0.10.0'}
+
+  source-map-js@1.3.0:
+    resolution: {integrity: sha512-pdUVfIWcK0kCgK831ibqkZDcL7I9zljjOu0TQFnA+fiQ6y1CYqYB7RkTOHHO45FGMg5P/Mvk/+4ToQ7gAYAL5Q==}
+    engines: {node: '>=6.0.0'}
 
   source-map-loader@3.0.2:
     resolution: {integrity: sha512-BokxPoLjyl3iOrgkWaakaxqnelAJSS+0V+De0kKIq6lyWrXuiPgYTGp6z3iHmqljKAaLXwZa+ctD8GccRJeVvg==}
@@ -5122,6 +5125,7 @@ packages:
 
   tldts-core@7.4.20:
     resolution: {integrity: sha512-C630TWXZCZmLq0F2bW4QqwnaaxCQ/svpAqvJwnC4JvgEM5ohhBnGsEzTLSOXcN+xjz+kEaHS5uoWIw2klnqd0A==}
+    deprecated: Partial release, see https://github.com/remusao/tldts/issues/2735. Use >=7.4.22.
 
   tldts-icann@7.4.19:
     resolution: {integrity: sha512-lnGUR5BZm5UpNDYMBFGAr9pxS2RTUr/euXuJ9o1irR+zKhsBAFUn7quHoZt8UP/eIwykp4ye5f56bCjMBytbTg==}
@@ -6810,7 +6814,7 @@ snapshots:
       react-refresh: 0.14.2
       schema-utils: 4.5.0
       source-map: 0.7.6
-      webpack: 5.111.1(cssnano@6.1.2(postcss@8.5.26))(csso@5.0.5)(postcss@8.5.26)(svgo@3.3.5)(webpack-cli@5.1.4)
+      webpack: 5.111.1(cssnano@6.1.2(postcss@8.5.34))(csso@5.0.5)(postcss@8.5.34)(svgo@3.3.5)(webpack-cli@5.1.4)
     optionalDependencies:
       type-fest: 5.10.0
       webpack-dev-server: 6.1.0(supports-color@10.2.2)(webpack-cli@5.1.4)(webpack@5.111.1)
@@ -6834,7 +6838,7 @@ snapshots:
       sentry: 0.45.0
       supports-color: 8.1.1
     optionalDependencies:
-      webpack: 5.111.1(cssnano@6.1.2(postcss@8.5.26))(csso@5.0.5)(postcss@8.5.26)(svgo@3.3.5)(webpack-cli@5.1.4)
+      webpack: 5.111.1(cssnano@6.1.2(postcss@8.5.34))(csso@5.0.5)(postcss@8.5.34)(svgo@3.3.5)(webpack-cli@5.1.4)
 
   '@sentry/conventions@0.29.0': {}
 
@@ -6881,7 +6885,7 @@ snapshots:
       '@csstools/css-parser-algorithms': 4.0.2(@csstools/css-tokenizer@4.0.2)
       '@csstools/css-tokenizer': 4.0.2
       '@csstools/media-query-list-parser': 5.0.2(@csstools/css-parser-algorithms@4.0.2(@csstools/css-tokenizer@4.0.2))(@csstools/css-tokenizer@4.0.2)
-      postcss: 8.5.26
+      postcss: 8.5.34
       postcss-selector-parser: 7.1.7
       postcss-value-parser: 4.2.0
       style-search: 0.1.0
@@ -7334,22 +7338,22 @@ snapshots:
 
   '@webpack-cli/configtest@2.1.1(webpack-cli@5.1.4)(webpack@5.111.1)':
     dependencies:
-      webpack: 5.111.1(cssnano@6.1.2(postcss@8.5.26))(csso@5.0.5)(postcss@8.5.26)(svgo@3.3.5)(webpack-cli@5.1.4)
+      webpack: 5.111.1(cssnano@6.1.2(postcss@8.5.34))(csso@5.0.5)(postcss@8.5.34)(svgo@3.3.5)(webpack-cli@5.1.4)
       webpack-cli: 5.1.4(webpack-bundle-analyzer@4.10.2)(webpack-dev-server@6.1.0)(webpack@5.111.1)
 
   '@webpack-cli/info@2.0.2(webpack-cli@5.1.4)(webpack@5.111.1)':
     dependencies:
-      webpack: 5.111.1(cssnano@6.1.2(postcss@8.5.26))(csso@5.0.5)(postcss@8.5.26)(svgo@3.3.5)(webpack-cli@5.1.4)
+      webpack: 5.111.1(cssnano@6.1.2(postcss@8.5.34))(csso@5.0.5)(postcss@8.5.34)(svgo@3.3.5)(webpack-cli@5.1.4)
       webpack-cli: 5.1.4(webpack-bundle-analyzer@4.10.2)(webpack-dev-server@6.1.0)(webpack@5.111.1)
 
   '@webpack-cli/serve@2.0.5(webpack-cli@5.1.4)(webpack-dev-server@6.1.0)(webpack@5.111.1)':
     dependencies:
-      webpack: 5.111.1(cssnano@6.1.2(postcss@8.5.26))(csso@5.0.5)(postcss@8.5.26)(svgo@3.3.5)(webpack-cli@5.1.4)
+      webpack: 5.111.1(cssnano@6.1.2(postcss@8.5.34))(csso@5.0.5)(postcss@8.5.34)(svgo@3.3.5)(webpack-cli@5.1.4)
       webpack-cli: 5.1.4(webpack-bundle-analyzer@4.10.2)(webpack-dev-server@6.1.0)(webpack@5.111.1)
     optionalDependencies:
       webpack-dev-server: 6.1.0(supports-color@10.2.2)(webpack-cli@5.1.4)(webpack@5.111.1)
 
-  '@wordpress/babel-preset-default@10.0.0(supports-color@10.2.2)':
+  '@wordpress/babel-preset-default@10.3.0(supports-color@10.2.2)':
     dependencies:
       '@babel/core': 7.29.7(supports-color@10.2.2)
       '@babel/plugin-syntax-import-attributes': 7.27.1(@babel/core@7.29.7(supports-color@10.2.2))
@@ -7357,46 +7361,47 @@ snapshots:
       '@babel/plugin-transform-runtime': 7.29.7(@babel/core@7.29.7(supports-color@10.2.2))(supports-color@10.2.2)
       '@babel/preset-env': 7.28.0(@babel/core@7.29.7(supports-color@10.2.2))(supports-color@10.2.2)
       '@babel/preset-typescript': 7.27.1(@babel/core@7.29.7(supports-color@10.2.2))(supports-color@10.2.2)
-      '@wordpress/browserslist-config': 7.0.0
-      '@wordpress/warning': 4.0.0
+      '@wordpress/browserslist-config': 7.3.0
+      '@wordpress/warning': 4.3.0
       browserslist: 4.29.3
       core-js: 3.51.0
       react: 19.3.1
     transitivePeerDependencies:
       - supports-color
 
-  '@wordpress/browserslist-config@7.0.0': {}
+  '@wordpress/browserslist-config@7.3.0': {}
 
-  '@wordpress/compose@9.0.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@wordpress/compose@9.3.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@types/mousetrap': 1.6.15
-      '@wordpress/deprecated': 5.0.0
-      '@wordpress/dom': 5.0.0
-      '@wordpress/element': 10.0.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@wordpress/is-shallow-equal': 6.0.0
-      '@wordpress/keycodes': 5.0.0
-      '@wordpress/priority-queue': 4.0.0
-      '@wordpress/private-apis': 3.0.0
-      '@wordpress/undo-manager': 2.0.0
+      '@wordpress/deprecated': 5.3.0
+      '@wordpress/dom': 5.3.0
+      '@wordpress/element': 10.3.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@wordpress/is-shallow-equal': 6.3.0
+      '@wordpress/keycodes': 5.3.0
+      '@wordpress/priority-queue': 4.3.0
+      '@wordpress/private-apis': 3.3.0
+      '@wordpress/undo-manager': 2.3.0
       change-case: 4.1.2
       mousetrap: 1.6.5
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
 
-  '@wordpress/dependency-extraction-webpack-plugin@7.0.0(webpack@5.111.1)':
+  '@wordpress/dependency-extraction-webpack-plugin@7.3.0(webpack@5.111.1)':
     dependencies:
       json2php: 0.0.9
-      webpack: 5.111.1(cssnano@6.1.2(postcss@8.5.26))(csso@5.0.5)(postcss@8.5.26)(svgo@3.3.5)(webpack-cli@5.1.4)
+      webpack: 5.111.1(cssnano@6.1.2(postcss@8.5.34))(csso@5.0.5)(postcss@8.5.34)(svgo@3.3.5)(webpack-cli@5.1.4)
 
-  '@wordpress/deprecated@5.0.0':
+  '@wordpress/deprecated@5.3.0':
     dependencies:
-      '@wordpress/hooks': 5.0.0
+      '@wordpress/hooks': 5.3.0
 
-  '@wordpress/dom@5.0.0':
+  '@wordpress/dom@5.3.0':
     dependencies:
-      '@wordpress/deprecated': 5.0.0
+      '@wordpress/deprecated': 5.3.0
+      '@wordpress/private-apis': 3.3.0
 
-  '@wordpress/e2e-test-utils-playwright@3.1.0(@playwright/test@1.64.1)(@types/node@24.0.15)(supports-color@10.2.2)(webpack@5.111.1)':
+  '@wordpress/e2e-test-utils-playwright@3.4.0(@playwright/test@1.64.1)(@types/node@24.0.15)(supports-color@10.2.2)(webpack@5.111.1)':
     dependencies:
       '@playwright/test': 1.64.1
       change-case: 4.1.2
@@ -7415,22 +7420,22 @@ snapshots:
       - webpack
       - yauzl
 
-  '@wordpress/element@10.0.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@wordpress/element@10.3.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
-      '@wordpress/escape-html': 4.0.0
+      '@wordpress/escape-html': 4.3.0
       change-case: 4.1.2
       is-plain-object: 5.1.0
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
 
-  '@wordpress/escape-html@4.0.0': {}
+  '@wordpress/escape-html@4.3.0': {}
 
-  '@wordpress/eslint-plugin@28.0.0(@typescript-eslint/eslint-plugin@8.72.1(@typescript-eslint/parser@8.72.1(eslint@10.12.0(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3))(eslint@10.12.0(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3))(@typescript-eslint/parser@8.72.1(eslint@10.12.0(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3))(eslint@10.12.0(supports-color@10.2.2))(postcss@8.5.26)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(stylelint@17.16.0(supports-color@10.2.2)(typescript@6.0.3))(supports-color@10.2.2)(typescript@6.0.3)(wp-prettier@3.9.6)':
+  '@wordpress/eslint-plugin@29.0.0(@typescript-eslint/eslint-plugin@8.72.1(@typescript-eslint/parser@8.72.1(eslint@10.12.0(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3))(eslint@10.12.0(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3))(@typescript-eslint/parser@8.72.1(eslint@10.12.0(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3))(eslint@10.12.0(supports-color@10.2.2))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2)(typescript@6.0.3)(wp-prettier@3.9.6)':
     dependencies:
       '@eslint/compat': 2.1.1(eslint@10.12.0(supports-color@10.2.2))
       '@vitest/eslint-plugin': 1.6.28(@typescript-eslint/eslint-plugin@8.72.1(@typescript-eslint/parser@8.72.1(eslint@10.12.0(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3))(eslint@10.12.0(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3))(eslint@10.12.0(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)
-      '@wordpress/prettier-config': 5.0.0(wp-prettier@3.9.6)
-      '@wordpress/theme': 3.0.0(postcss@8.5.26)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(stylelint@17.16.0(supports-color@10.2.2)(typescript@6.0.3))
+      '@wordpress/prettier-config': 5.3.0(wp-prettier@3.9.6)
+      '@wordpress/theme': 5.1.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       cosmiconfig: 7.1.0
       eslint: 10.12.0(supports-color@10.2.2)
       eslint-config-prettier: 10.1.8(eslint@10.12.0(supports-color@10.2.2))
@@ -7455,78 +7460,73 @@ snapshots:
       - '@types/react-dom'
       - '@typescript-eslint/eslint-plugin'
       - '@typescript-eslint/parser'
-      - esbuild
       - eslint-import-resolver-webpack
       - eslint-plugin-import-x
       - jest
-      - lightningcss
-      - postcss
       - react
       - react-dom
-      - stylelint
       - supports-color
-      - vite
       - vitest
 
-  '@wordpress/hooks@5.0.0': {}
+  '@wordpress/hooks@5.3.0': {}
 
-  '@wordpress/i18n@7.0.0':
+  '@wordpress/i18n@7.3.0':
     dependencies:
       '@tannin/sprintf': 1.3.4
-      '@wordpress/hooks': 5.0.0
+      '@wordpress/hooks': 5.3.0
       gettext-parser: 1.4.0
       tannin: 1.2.0
 
-  '@wordpress/is-shallow-equal@6.0.0': {}
+  '@wordpress/is-shallow-equal@6.3.0': {}
 
-  '@wordpress/keycodes@5.0.0':
+  '@wordpress/keycodes@5.3.0':
     dependencies:
-      '@wordpress/i18n': 7.0.0
+      '@wordpress/i18n': 7.3.0
 
-  '@wordpress/npm-package-json-lint-config@6.0.0(npm-package-json-lint@6.4.0(supports-color@10.2.2)(typescript@6.0.3))':
+  '@wordpress/npm-package-json-lint-config@6.3.0(npm-package-json-lint@6.4.0(supports-color@10.2.2)(typescript@6.0.3))':
     dependencies:
       npm-package-json-lint: 6.4.0(supports-color@10.2.2)(typescript@6.0.3)
 
-  '@wordpress/postcss-plugins-preset@6.0.0(postcss@8.5.26)':
+  '@wordpress/postcss-plugins-preset@6.3.0(postcss@8.5.34)':
     dependencies:
-      '@wordpress/browserslist-config': 7.0.0
-      autoprefixer: 10.6.2(postcss@8.5.26)
-      postcss: 8.5.26
-      postcss-import: 16.2.0(postcss@8.5.26)
+      '@wordpress/browserslist-config': 7.3.0
+      autoprefixer: 10.6.2(postcss@8.5.34)
+      postcss: 8.5.34
+      postcss-import: 16.2.0(postcss@8.5.34)
 
-  '@wordpress/prettier-config@5.0.0(wp-prettier@3.9.6)':
+  '@wordpress/prettier-config@5.3.0(wp-prettier@3.9.6)':
     dependencies:
       prettier: wp-prettier@3.9.6
 
-  '@wordpress/priority-queue@4.0.0':
+  '@wordpress/priority-queue@4.3.0':
     dependencies:
       requestidlecallback: 0.3.0
 
-  '@wordpress/private-apis@3.0.0': {}
+  '@wordpress/private-apis@3.3.0': {}
 
-  '@wordpress/scripts@37.0.0(@playwright/test@1.64.1)(@types/node@24.0.15)(@typescript-eslint/eslint-plugin@8.72.1(@typescript-eslint/parser@8.72.1(eslint@10.12.0(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3))(eslint@10.12.0(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3))(@typescript-eslint/parser@8.72.1(eslint@10.12.0(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3))(csso@5.0.5)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2)(svgo@3.3.5)(type-fest@5.10.0)(typescript@6.0.3)':
+  '@wordpress/scripts@37.3.0(@playwright/test@1.64.1)(@types/node@24.0.15)(@typescript-eslint/eslint-plugin@8.72.1(@typescript-eslint/parser@8.72.1(eslint@10.12.0(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3))(eslint@10.12.0(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3))(@typescript-eslint/parser@8.72.1(eslint@10.12.0(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3))(@wordpress/theme@5.1.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(csso@5.0.5)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2)(svgo@3.3.5)(type-fest@5.10.0)(typescript@6.0.3)':
     dependencies:
       '@babel/core': 7.29.7(supports-color@10.2.2)
       '@pmmmwh/react-refresh-webpack-plugin': 0.6.3(react-refresh@0.14.2)(type-fest@5.10.0)(webpack-dev-server@6.1.0)(webpack@5.111.1)
       '@svgr/webpack': 8.1.0(supports-color@10.2.2)(typescript@6.0.3)
-      '@wordpress/babel-preset-default': 10.0.0(supports-color@10.2.2)
-      '@wordpress/browserslist-config': 7.0.0
-      '@wordpress/dependency-extraction-webpack-plugin': 7.0.0(webpack@5.111.1)
-      '@wordpress/e2e-test-utils-playwright': 3.1.0(@playwright/test@1.64.1)(@types/node@24.0.15)(supports-color@10.2.2)(webpack@5.111.1)
-      '@wordpress/eslint-plugin': 28.0.0(@typescript-eslint/eslint-plugin@8.72.1(@typescript-eslint/parser@8.72.1(eslint@10.12.0(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3))(eslint@10.12.0(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3))(@typescript-eslint/parser@8.72.1(eslint@10.12.0(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3))(eslint@10.12.0(supports-color@10.2.2))(postcss@8.5.26)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(stylelint@17.16.0(supports-color@10.2.2)(typescript@6.0.3))(supports-color@10.2.2)(typescript@6.0.3)(wp-prettier@3.9.6)
-      '@wordpress/npm-package-json-lint-config': 6.0.0(npm-package-json-lint@6.4.0(supports-color@10.2.2)(typescript@6.0.3))
-      '@wordpress/postcss-plugins-preset': 6.0.0(postcss@8.5.26)
-      '@wordpress/prettier-config': 5.0.0(wp-prettier@3.9.6)
-      '@wordpress/stylelint-config': 27.0.0(postcss@8.5.26)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(stylelint-scss@7.4.0(stylelint@17.16.0(supports-color@10.2.2)(typescript@6.0.3)))(stylelint@17.16.0(supports-color@10.2.2)(typescript@6.0.3))
+      '@wordpress/babel-preset-default': 10.3.0(supports-color@10.2.2)
+      '@wordpress/browserslist-config': 7.3.0
+      '@wordpress/dependency-extraction-webpack-plugin': 7.3.0(webpack@5.111.1)
+      '@wordpress/e2e-test-utils-playwright': 3.4.0(@playwright/test@1.64.1)(@types/node@24.0.15)(supports-color@10.2.2)(webpack@5.111.1)
+      '@wordpress/eslint-plugin': 29.0.0(@typescript-eslint/eslint-plugin@8.72.1(@typescript-eslint/parser@8.72.1(eslint@10.12.0(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3))(eslint@10.12.0(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3))(@typescript-eslint/parser@8.72.1(eslint@10.12.0(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3))(eslint@10.12.0(supports-color@10.2.2))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2)(typescript@6.0.3)(wp-prettier@3.9.6)
+      '@wordpress/npm-package-json-lint-config': 6.3.0(npm-package-json-lint@6.4.0(supports-color@10.2.2)(typescript@6.0.3))
+      '@wordpress/postcss-plugins-preset': 6.3.0(postcss@8.5.34)
+      '@wordpress/prettier-config': 5.3.0(wp-prettier@3.9.6)
+      '@wordpress/stylelint-config': 27.3.0(@wordpress/theme@5.1.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(postcss@8.5.34)(stylelint-scss@7.4.0(stylelint@17.16.0(supports-color@10.2.2)(typescript@6.0.3)))(stylelint@17.16.0(supports-color@10.2.2)(typescript@6.0.3))
       adm-zip: 0.6.1
       babel-loader: 9.2.1(@babel/core@7.29.7(supports-color@10.2.2))(webpack@5.111.1)
       browserslist: 4.29.3
       chalk: 4.1.2
       check-node-version: 4.2.1
-      copy-webpack-plugin: 10.2.4(webpack@5.111.1)
+      copy-webpack-plugin: 14.0.0(webpack@5.111.1)
       cross-spawn: 7.0.6
       css-loader: 6.11.0(webpack@5.111.1)
-      cssnano: 6.1.2(postcss@8.5.26)
+      cssnano: 6.1.2(postcss@8.5.34)
       dir-glob: 3.0.1
       eslint: 10.12.0(supports-color@10.2.2)
       fast-glob: 3.3.3
@@ -7536,8 +7536,8 @@ snapshots:
       minimist: 1.2.8
       npm-package-json-lint: 6.4.0(supports-color@10.2.2)(typescript@6.0.3)
       npm-packlist: 3.0.0
-      postcss: 8.5.26
-      postcss-loader: 6.2.1(postcss@8.5.26)(webpack@5.111.1)
+      postcss: 8.5.34
+      postcss-loader: 6.2.1(postcss@8.5.34)(webpack@5.111.1)
       prettier: wp-prettier@3.9.6
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
@@ -7551,9 +7551,9 @@ snapshots:
       source-map-loader: 3.0.2(webpack@5.111.1)
       stylelint: 17.16.0(supports-color@10.2.2)(typescript@6.0.3)
       stylelint-scss: 7.4.0(stylelint@17.16.0(supports-color@10.2.2)(typescript@6.0.3))
-      terser-webpack-plugin: 5.6.1(cssnano@6.1.2(postcss@8.5.26))(csso@5.0.5)(postcss@8.5.26)(webpack@5.111.1)
+      terser-webpack-plugin: 5.6.1(cssnano@6.1.2(postcss@8.5.34))(csso@5.0.5)(postcss@8.5.34)(webpack@5.111.1)
       url-loader: 4.1.1(webpack@5.111.1)
-      webpack: 5.111.1(cssnano@6.1.2(postcss@8.5.26))(csso@5.0.5)(postcss@8.5.26)(svgo@3.3.5)(webpack-cli@5.1.4)
+      webpack: 5.111.1(cssnano@6.1.2(postcss@8.5.34))(csso@5.0.5)(postcss@8.5.34)(svgo@3.3.5)(webpack-cli@5.1.4)
       webpack-bundle-analyzer: 4.10.2
       webpack-cli: 5.1.4(webpack-bundle-analyzer@4.10.2)(webpack-dev-server@6.1.0)(webpack@5.111.1)
       webpack-dev-server: 6.1.0(supports-color@10.2.2)(webpack-cli@5.1.4)(webpack@5.111.1)
@@ -7574,6 +7574,7 @@ snapshots:
       - '@typescript-eslint/eslint-plugin'
       - '@typescript-eslint/parser'
       - '@webpack-cli/generators'
+      - '@wordpress/theme'
       - bufferutil
       - clean-css
       - csso
@@ -7601,53 +7602,57 @@ snapshots:
       - webpack-plugin-serve
       - yauzl
 
-  '@wordpress/style-runtime@0.14.0': {}
+  '@wordpress/style-runtime@0.17.0': {}
 
-  '@wordpress/stylelint-config@27.0.0(postcss@8.5.26)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(stylelint-scss@7.4.0(stylelint@17.16.0(supports-color@10.2.2)(typescript@6.0.3)))(stylelint@17.16.0(supports-color@10.2.2)(typescript@6.0.3))':
+  '@wordpress/stylelint-config@27.3.0(@wordpress/theme@5.1.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(postcss@8.5.34)(stylelint-scss@7.4.0(stylelint@17.16.0(supports-color@10.2.2)(typescript@6.0.3)))(stylelint@17.16.0(supports-color@10.2.2)(typescript@6.0.3))':
     dependencies:
       '@stylistic/stylelint-plugin': 5.3.1(stylelint@17.16.0(supports-color@10.2.2)(typescript@6.0.3))
-      '@wordpress/theme': 3.0.0(postcss@8.5.26)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(stylelint@17.16.0(supports-color@10.2.2)(typescript@6.0.3))
+      '@wordpress/theme-build-tools': 1.2.0(@wordpress/theme@5.1.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(postcss@8.5.34)(stylelint@17.16.0(supports-color@10.2.2)(typescript@6.0.3))
       stylelint: 17.16.0(supports-color@10.2.2)(typescript@6.0.3)
       stylelint-config-recommended: 18.0.0(stylelint@17.16.0(supports-color@10.2.2)(typescript@6.0.3))
-      stylelint-config-recommended-scss: 17.0.1(postcss@8.5.26)(stylelint@17.16.0(supports-color@10.2.2)(typescript@6.0.3))
+      stylelint-config-recommended-scss: 17.0.1(postcss@8.5.34)(stylelint@17.16.0(supports-color@10.2.2)(typescript@6.0.3))
       stylelint-scss: 7.4.0(stylelint@17.16.0(supports-color@10.2.2)(typescript@6.0.3))
+    optionalDependencies:
+      '@wordpress/theme': 5.1.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
     transitivePeerDependencies:
-      - '@types/react'
-      - '@types/react-dom'
       - esbuild
       - lightningcss
       - postcss
-      - react
-      - react-dom
       - vite
 
-  '@wordpress/theme@3.0.0(postcss@8.5.26)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(stylelint@17.16.0(supports-color@10.2.2)(typescript@6.0.3))':
+  '@wordpress/theme-build-tools@1.2.0(@wordpress/theme@5.1.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(postcss@8.5.34)(stylelint@17.16.0(supports-color@10.2.2)(typescript@6.0.3))':
     dependencies:
       '@babel/parser': 7.29.7
       '@babel/types': 7.29.8
       '@jridgewell/remapping': 2.3.5
       '@jridgewell/trace-mapping': 0.3.31
-      '@wordpress/compose': 9.0.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@wordpress/deprecated': 5.0.0
-      '@wordpress/element': 10.0.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@wordpress/private-apis': 3.0.0
-      '@wordpress/style-runtime': 0.14.0
-      colorjs.io: 0.7.1
       magic-string: 0.30.21
+      postcss-value-parser: 4.2.0
+    optionalDependencies:
+      '@wordpress/theme': 5.1.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      postcss: 8.5.34
+      stylelint: 17.16.0(supports-color@10.2.2)(typescript@6.0.3)
+
+  '@wordpress/theme@5.1.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+    dependencies:
+      '@wordpress/compose': 9.3.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@wordpress/deprecated': 5.3.0
+      '@wordpress/element': 10.3.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@wordpress/private-apis': 3.3.0
+      '@wordpress/style-runtime': 0.17.0
+      colorjs.io: 0.7.1
       memize: 2.1.1
     optionalDependencies:
-      postcss: 8.5.26
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
-      stylelint: 17.16.0(supports-color@10.2.2)(typescript@6.0.3)
     transitivePeerDependencies:
       - '@types/react-dom'
 
-  '@wordpress/undo-manager@2.0.0':
+  '@wordpress/undo-manager@2.3.0':
     dependencies:
-      '@wordpress/is-shallow-equal': 6.0.0
+      '@wordpress/is-shallow-equal': 6.3.0
 
-  '@wordpress/warning@4.0.0': {}
+  '@wordpress/warning@4.3.0': {}
 
   '@xtuc/ieee754@1.2.0': {}
 
@@ -7746,8 +7751,6 @@ snapshots:
 
   array-union@2.1.0: {}
 
-  array-union@3.0.1: {}
-
   array.prototype.findlast@1.2.5:
     dependencies:
       call-bind: 1.0.9
@@ -7818,13 +7821,13 @@ snapshots:
       stubborn-fs: 2.0.0
       when-exit: 2.1.5
 
-  autoprefixer@10.6.2(postcss@8.5.26):
+  autoprefixer@10.6.2(postcss@8.5.34):
     dependencies:
       browserslist: 4.29.3
       caniuse-lite: 1.0.30001816
       fraction.js: 5.3.4
       picocolors: 1.1.1
-      postcss: 8.5.26
+      postcss: 8.5.34
       postcss-value-parser: 4.2.0
 
   available-typed-arrays@1.0.7:
@@ -7840,7 +7843,7 @@ snapshots:
       '@babel/core': 7.29.7(supports-color@10.2.2)
       find-cache-dir: 4.0.0
       schema-utils: 4.5.0
-      webpack: 5.111.1(cssnano@6.1.2(postcss@8.5.26))(csso@5.0.5)(postcss@8.5.26)(svgo@3.3.5)(webpack-cli@5.1.4)
+      webpack: 5.111.1(cssnano@6.1.2(postcss@8.5.34))(csso@5.0.5)(postcss@8.5.34)(svgo@3.3.5)(webpack-cli@5.1.4)
 
   babel-plugin-polyfill-corejs2@0.4.14(@babel/core@7.29.7(supports-color@10.2.2))(supports-color@10.2.2):
     dependencies:
@@ -8133,15 +8136,14 @@ snapshots:
 
   cookie@0.7.2: {}
 
-  copy-webpack-plugin@10.2.4(webpack@5.111.1):
+  copy-webpack-plugin@14.0.0(webpack@5.111.1):
     dependencies:
-      fast-glob: 3.3.3
       glob-parent: 6.0.2
-      globby: 12.2.0
       normalize-path: 3.0.0
       schema-utils: 4.5.0
-      serialize-javascript: 6.0.2
-      webpack: 5.111.1(cssnano@6.1.2(postcss@8.5.26))(csso@5.0.5)(postcss@8.5.26)(svgo@3.3.5)(webpack-cli@5.1.4)
+      serialize-javascript: 7.1.4
+      tinyglobby: 0.2.17
+      webpack: 5.111.1(cssnano@6.1.2(postcss@8.5.34))(csso@5.0.5)(postcss@8.5.34)(svgo@3.3.5)(webpack-cli@5.1.4)
 
   core-js-compat@3.44.0:
     dependencies:
@@ -8185,24 +8187,24 @@ snapshots:
 
   csp_evaluator@1.1.8: {}
 
-  css-declaration-sorter@7.2.0(postcss@8.5.26):
+  css-declaration-sorter@7.2.0(postcss@8.5.34):
     dependencies:
-      postcss: 8.5.26
+      postcss: 8.5.34
 
   css-functions-list@3.3.3: {}
 
   css-loader@6.11.0(webpack@5.111.1):
     dependencies:
-      icss-utils: 5.1.0(postcss@8.5.26)
-      postcss: 8.5.26
-      postcss-modules-extract-imports: 3.1.0(postcss@8.5.26)
-      postcss-modules-local-by-default: 4.2.0(postcss@8.5.26)
-      postcss-modules-scope: 3.2.1(postcss@8.5.26)
-      postcss-modules-values: 4.0.0(postcss@8.5.26)
+      icss-utils: 5.1.0(postcss@8.5.34)
+      postcss: 8.5.34
+      postcss-modules-extract-imports: 3.1.0(postcss@8.5.34)
+      postcss-modules-local-by-default: 4.2.0(postcss@8.5.34)
+      postcss-modules-scope: 3.2.1(postcss@8.5.34)
+      postcss-modules-values: 4.0.0(postcss@8.5.34)
       postcss-value-parser: 4.2.0
       semver: 7.8.5
     optionalDependencies:
-      webpack: 5.111.1(cssnano@6.1.2(postcss@8.5.26))(csso@5.0.5)(postcss@8.5.26)(svgo@3.3.5)(webpack-cli@5.1.4)
+      webpack: 5.111.1(cssnano@6.1.2(postcss@8.5.34))(csso@5.0.5)(postcss@8.5.34)(svgo@3.3.5)(webpack-cli@5.1.4)
 
   css-select@5.2.2:
     dependencies:
@@ -8231,49 +8233,49 @@ snapshots:
 
   cssesc@3.0.0: {}
 
-  cssnano-preset-default@6.1.2(postcss@8.5.26):
+  cssnano-preset-default@6.1.2(postcss@8.5.34):
     dependencies:
       browserslist: 4.29.3
-      css-declaration-sorter: 7.2.0(postcss@8.5.26)
-      cssnano-utils: 4.0.2(postcss@8.5.26)
-      postcss: 8.5.26
-      postcss-calc: 9.0.1(postcss@8.5.26)
-      postcss-colormin: 6.1.0(postcss@8.5.26)
-      postcss-convert-values: 6.1.0(postcss@8.5.26)
-      postcss-discard-comments: 6.0.2(postcss@8.5.26)
-      postcss-discard-duplicates: 6.0.3(postcss@8.5.26)
-      postcss-discard-empty: 6.0.3(postcss@8.5.26)
-      postcss-discard-overridden: 6.0.2(postcss@8.5.26)
-      postcss-merge-longhand: 6.0.5(postcss@8.5.26)
-      postcss-merge-rules: 6.1.1(postcss@8.5.26)
-      postcss-minify-font-values: 6.1.0(postcss@8.5.26)
-      postcss-minify-gradients: 6.0.3(postcss@8.5.26)
-      postcss-minify-params: 6.1.0(postcss@8.5.26)
-      postcss-minify-selectors: 6.0.4(postcss@8.5.26)
-      postcss-normalize-charset: 6.0.2(postcss@8.5.26)
-      postcss-normalize-display-values: 6.0.2(postcss@8.5.26)
-      postcss-normalize-positions: 6.0.2(postcss@8.5.26)
-      postcss-normalize-repeat-style: 6.0.2(postcss@8.5.26)
-      postcss-normalize-string: 6.0.2(postcss@8.5.26)
-      postcss-normalize-timing-functions: 6.0.2(postcss@8.5.26)
-      postcss-normalize-unicode: 6.1.0(postcss@8.5.26)
-      postcss-normalize-url: 6.0.2(postcss@8.5.26)
-      postcss-normalize-whitespace: 6.0.2(postcss@8.5.26)
-      postcss-ordered-values: 6.0.2(postcss@8.5.26)
-      postcss-reduce-initial: 6.1.0(postcss@8.5.26)
-      postcss-reduce-transforms: 6.0.2(postcss@8.5.26)
-      postcss-svgo: 6.0.3(postcss@8.5.26)
-      postcss-unique-selectors: 6.0.4(postcss@8.5.26)
+      css-declaration-sorter: 7.2.0(postcss@8.5.34)
+      cssnano-utils: 4.0.2(postcss@8.5.34)
+      postcss: 8.5.34
+      postcss-calc: 9.0.1(postcss@8.5.34)
+      postcss-colormin: 6.1.0(postcss@8.5.34)
+      postcss-convert-values: 6.1.0(postcss@8.5.34)
+      postcss-discard-comments: 6.0.2(postcss@8.5.34)
+      postcss-discard-duplicates: 6.0.3(postcss@8.5.34)
+      postcss-discard-empty: 6.0.3(postcss@8.5.34)
+      postcss-discard-overridden: 6.0.2(postcss@8.5.34)
+      postcss-merge-longhand: 6.0.5(postcss@8.5.34)
+      postcss-merge-rules: 6.1.1(postcss@8.5.34)
+      postcss-minify-font-values: 6.1.0(postcss@8.5.34)
+      postcss-minify-gradients: 6.0.3(postcss@8.5.34)
+      postcss-minify-params: 6.1.0(postcss@8.5.34)
+      postcss-minify-selectors: 6.0.4(postcss@8.5.34)
+      postcss-normalize-charset: 6.0.2(postcss@8.5.34)
+      postcss-normalize-display-values: 6.0.2(postcss@8.5.34)
+      postcss-normalize-positions: 6.0.2(postcss@8.5.34)
+      postcss-normalize-repeat-style: 6.0.2(postcss@8.5.34)
+      postcss-normalize-string: 6.0.2(postcss@8.5.34)
+      postcss-normalize-timing-functions: 6.0.2(postcss@8.5.34)
+      postcss-normalize-unicode: 6.1.0(postcss@8.5.34)
+      postcss-normalize-url: 6.0.2(postcss@8.5.34)
+      postcss-normalize-whitespace: 6.0.2(postcss@8.5.34)
+      postcss-ordered-values: 6.0.2(postcss@8.5.34)
+      postcss-reduce-initial: 6.1.0(postcss@8.5.34)
+      postcss-reduce-transforms: 6.0.2(postcss@8.5.34)
+      postcss-svgo: 6.0.3(postcss@8.5.34)
+      postcss-unique-selectors: 6.0.4(postcss@8.5.34)
 
-  cssnano-utils@4.0.2(postcss@8.5.26):
+  cssnano-utils@4.0.2(postcss@8.5.34):
     dependencies:
-      postcss: 8.5.26
+      postcss: 8.5.34
 
-  cssnano@6.1.2(postcss@8.5.26):
+  cssnano@6.1.2(postcss@8.5.34):
     dependencies:
-      cssnano-preset-default: 6.1.2(postcss@8.5.26)
+      cssnano-preset-default: 6.1.2(postcss@8.5.34)
       lilconfig: 3.1.3
-      postcss: 8.5.26
+      postcss: 8.5.34
 
   csso@5.0.5:
     dependencies:
@@ -9069,15 +9071,6 @@ snapshots:
       merge2: 1.4.1
       slash: 3.0.0
 
-  globby@12.2.0:
-    dependencies:
-      array-union: 3.0.1
-      dir-glob: 3.0.1
-      fast-glob: 3.3.3
-      ignore: 5.3.2
-      merge2: 1.4.1
-      slash: 4.0.0
-
   globby@16.2.4:
     dependencies:
       '@sindresorhus/merge-streams': 4.0.0
@@ -9195,9 +9188,9 @@ snapshots:
     dependencies:
       safer-buffer: 2.1.2
 
-  icss-utils@5.1.0(postcss@8.5.26):
+  icss-utils@5.1.0(postcss@8.5.34):
     dependencies:
-      postcss: 8.5.26
+      postcss: 8.5.34
 
   ignore-walk@4.0.1:
     dependencies:
@@ -9934,7 +9927,7 @@ snapshots:
     dependencies:
       schema-utils: 4.5.0
       tapable: 2.3.3
-      webpack: 5.111.1(cssnano@6.1.2(postcss@8.5.26))(csso@5.0.5)(postcss@8.5.26)(svgo@3.3.5)(webpack-cli@5.1.4)
+      webpack: 5.111.1(cssnano@6.1.2(postcss@8.5.34))(csso@5.0.5)(postcss@8.5.34)(svgo@3.3.5)(webpack-cli@5.1.4)
 
   minimatch@10.2.6:
     dependencies:
@@ -9952,17 +9945,17 @@ snapshots:
 
   minimist@1.2.8: {}
 
-  minimizer-webpack-plugin@5.13.0(cssnano@6.1.2(postcss@8.5.26))(csso@5.0.5)(postcss@8.5.26)(svgo@3.3.5)(webpack@5.111.1):
+  minimizer-webpack-plugin@5.13.0(cssnano@6.1.2(postcss@8.5.34))(csso@5.0.5)(postcss@8.5.34)(svgo@3.3.5)(webpack@5.111.1):
     dependencies:
       '@jridgewell/trace-mapping': 0.3.31
       jest-worker: 27.5.1
       schema-utils: 4.5.0
       terser: 5.51.2
-      webpack: 5.111.1(cssnano@6.1.2(postcss@8.5.26))(csso@5.0.5)(postcss@8.5.26)(svgo@3.3.5)(webpack-cli@5.1.4)
+      webpack: 5.111.1(cssnano@6.1.2(postcss@8.5.34))(csso@5.0.5)(postcss@8.5.34)(svgo@3.3.5)(webpack-cli@5.1.4)
     optionalDependencies:
-      cssnano: 6.1.2(postcss@8.5.26)
+      cssnano: 6.1.2(postcss@8.5.34)
       csso: 5.0.5
-      postcss: 8.5.26
+      postcss: 8.5.34
       svgo: 3.3.5
 
   minipass@7.1.3: {}
@@ -9984,7 +9977,7 @@ snapshots:
       dns-packet: 5.6.1
       thunky: 1.1.0
 
-  nanoid@3.3.18: {}
+  nanoid@3.3.20: {}
 
   napi-postinstall@0.3.7: {}
 
@@ -10308,189 +10301,189 @@ snapshots:
 
   possible-typed-array-names@1.1.0: {}
 
-  postcss-calc@9.0.1(postcss@8.5.26):
+  postcss-calc@9.0.1(postcss@8.5.34):
     dependencies:
-      postcss: 8.5.26
+      postcss: 8.5.34
       postcss-selector-parser: 6.1.5
       postcss-value-parser: 4.2.0
 
-  postcss-colormin@6.1.0(postcss@8.5.26):
+  postcss-colormin@6.1.0(postcss@8.5.34):
     dependencies:
       browserslist: 4.29.3
       caniuse-api: 3.0.0
       colord: 2.10.0
-      postcss: 8.5.26
+      postcss: 8.5.34
       postcss-value-parser: 4.2.0
 
-  postcss-convert-values@6.1.0(postcss@8.5.26):
+  postcss-convert-values@6.1.0(postcss@8.5.34):
     dependencies:
       browserslist: 4.29.3
-      postcss: 8.5.26
+      postcss: 8.5.34
       postcss-value-parser: 4.2.0
 
-  postcss-discard-comments@6.0.2(postcss@8.5.26):
+  postcss-discard-comments@6.0.2(postcss@8.5.34):
     dependencies:
-      postcss: 8.5.26
+      postcss: 8.5.34
 
-  postcss-discard-duplicates@6.0.3(postcss@8.5.26):
+  postcss-discard-duplicates@6.0.3(postcss@8.5.34):
     dependencies:
-      postcss: 8.5.26
+      postcss: 8.5.34
 
-  postcss-discard-empty@6.0.3(postcss@8.5.26):
+  postcss-discard-empty@6.0.3(postcss@8.5.34):
     dependencies:
-      postcss: 8.5.26
+      postcss: 8.5.34
 
-  postcss-discard-overridden@6.0.2(postcss@8.5.26):
+  postcss-discard-overridden@6.0.2(postcss@8.5.34):
     dependencies:
-      postcss: 8.5.26
+      postcss: 8.5.34
 
-  postcss-import@16.2.0(postcss@8.5.26):
+  postcss-import@16.2.0(postcss@8.5.34):
     dependencies:
-      postcss: 8.5.26
+      postcss: 8.5.34
       postcss-value-parser: 4.2.0
       read-cache: 1.0.2
       resolve: 1.22.10
 
-  postcss-loader@6.2.1(postcss@8.5.26)(webpack@5.111.1):
+  postcss-loader@6.2.1(postcss@8.5.34)(webpack@5.111.1):
     dependencies:
       cosmiconfig: 7.1.0
       klona: 2.0.6
-      postcss: 8.5.26
+      postcss: 8.5.34
       semver: 7.8.5
-      webpack: 5.111.1(cssnano@6.1.2(postcss@8.5.26))(csso@5.0.5)(postcss@8.5.26)(svgo@3.3.5)(webpack-cli@5.1.4)
+      webpack: 5.111.1(cssnano@6.1.2(postcss@8.5.34))(csso@5.0.5)(postcss@8.5.34)(svgo@3.3.5)(webpack-cli@5.1.4)
 
   postcss-media-query-parser@0.2.3: {}
 
-  postcss-merge-longhand@6.0.5(postcss@8.5.26):
+  postcss-merge-longhand@6.0.5(postcss@8.5.34):
     dependencies:
-      postcss: 8.5.26
+      postcss: 8.5.34
       postcss-value-parser: 4.2.0
-      stylehacks: 6.1.1(postcss@8.5.26)
+      stylehacks: 6.1.1(postcss@8.5.34)
 
-  postcss-merge-rules@6.1.1(postcss@8.5.26):
+  postcss-merge-rules@6.1.1(postcss@8.5.34):
     dependencies:
       browserslist: 4.29.3
       caniuse-api: 3.0.0
-      cssnano-utils: 4.0.2(postcss@8.5.26)
-      postcss: 8.5.26
+      cssnano-utils: 4.0.2(postcss@8.5.34)
+      postcss: 8.5.34
       postcss-selector-parser: 6.1.5
 
-  postcss-minify-font-values@6.1.0(postcss@8.5.26):
+  postcss-minify-font-values@6.1.0(postcss@8.5.34):
     dependencies:
-      postcss: 8.5.26
+      postcss: 8.5.34
       postcss-value-parser: 4.2.0
 
-  postcss-minify-gradients@6.0.3(postcss@8.5.26):
+  postcss-minify-gradients@6.0.3(postcss@8.5.34):
     dependencies:
       colord: 2.10.0
-      cssnano-utils: 4.0.2(postcss@8.5.26)
-      postcss: 8.5.26
+      cssnano-utils: 4.0.2(postcss@8.5.34)
+      postcss: 8.5.34
       postcss-value-parser: 4.2.0
 
-  postcss-minify-params@6.1.0(postcss@8.5.26):
+  postcss-minify-params@6.1.0(postcss@8.5.34):
     dependencies:
       browserslist: 4.29.3
-      cssnano-utils: 4.0.2(postcss@8.5.26)
-      postcss: 8.5.26
+      cssnano-utils: 4.0.2(postcss@8.5.34)
+      postcss: 8.5.34
       postcss-value-parser: 4.2.0
 
-  postcss-minify-selectors@6.0.4(postcss@8.5.26):
+  postcss-minify-selectors@6.0.4(postcss@8.5.34):
     dependencies:
-      postcss: 8.5.26
+      postcss: 8.5.34
       postcss-selector-parser: 6.1.5
 
-  postcss-modules-extract-imports@3.1.0(postcss@8.5.26):
+  postcss-modules-extract-imports@3.1.0(postcss@8.5.34):
     dependencies:
-      postcss: 8.5.26
+      postcss: 8.5.34
 
-  postcss-modules-local-by-default@4.2.0(postcss@8.5.26):
+  postcss-modules-local-by-default@4.2.0(postcss@8.5.34):
     dependencies:
-      icss-utils: 5.1.0(postcss@8.5.26)
-      postcss: 8.5.26
+      icss-utils: 5.1.0(postcss@8.5.34)
+      postcss: 8.5.34
       postcss-selector-parser: 7.1.7
       postcss-value-parser: 4.2.0
 
-  postcss-modules-scope@3.2.1(postcss@8.5.26):
+  postcss-modules-scope@3.2.1(postcss@8.5.34):
     dependencies:
-      postcss: 8.5.26
+      postcss: 8.5.34
       postcss-selector-parser: 7.1.7
 
-  postcss-modules-values@4.0.0(postcss@8.5.26):
+  postcss-modules-values@4.0.0(postcss@8.5.34):
     dependencies:
-      icss-utils: 5.1.0(postcss@8.5.26)
-      postcss: 8.5.26
+      icss-utils: 5.1.0(postcss@8.5.34)
+      postcss: 8.5.34
 
-  postcss-normalize-charset@6.0.2(postcss@8.5.26):
+  postcss-normalize-charset@6.0.2(postcss@8.5.34):
     dependencies:
-      postcss: 8.5.26
+      postcss: 8.5.34
 
-  postcss-normalize-display-values@6.0.2(postcss@8.5.26):
+  postcss-normalize-display-values@6.0.2(postcss@8.5.34):
     dependencies:
-      postcss: 8.5.26
+      postcss: 8.5.34
       postcss-value-parser: 4.2.0
 
-  postcss-normalize-positions@6.0.2(postcss@8.5.26):
+  postcss-normalize-positions@6.0.2(postcss@8.5.34):
     dependencies:
-      postcss: 8.5.26
+      postcss: 8.5.34
       postcss-value-parser: 4.2.0
 
-  postcss-normalize-repeat-style@6.0.2(postcss@8.5.26):
+  postcss-normalize-repeat-style@6.0.2(postcss@8.5.34):
     dependencies:
-      postcss: 8.5.26
+      postcss: 8.5.34
       postcss-value-parser: 4.2.0
 
-  postcss-normalize-string@6.0.2(postcss@8.5.26):
+  postcss-normalize-string@6.0.2(postcss@8.5.34):
     dependencies:
-      postcss: 8.5.26
+      postcss: 8.5.34
       postcss-value-parser: 4.2.0
 
-  postcss-normalize-timing-functions@6.0.2(postcss@8.5.26):
+  postcss-normalize-timing-functions@6.0.2(postcss@8.5.34):
     dependencies:
-      postcss: 8.5.26
+      postcss: 8.5.34
       postcss-value-parser: 4.2.0
 
-  postcss-normalize-unicode@6.1.0(postcss@8.5.26):
+  postcss-normalize-unicode@6.1.0(postcss@8.5.34):
     dependencies:
       browserslist: 4.29.3
-      postcss: 8.5.26
+      postcss: 8.5.34
       postcss-value-parser: 4.2.0
 
-  postcss-normalize-url@6.0.2(postcss@8.5.26):
+  postcss-normalize-url@6.0.2(postcss@8.5.34):
     dependencies:
-      postcss: 8.5.26
+      postcss: 8.5.34
       postcss-value-parser: 4.2.0
 
-  postcss-normalize-whitespace@6.0.2(postcss@8.5.26):
+  postcss-normalize-whitespace@6.0.2(postcss@8.5.34):
     dependencies:
-      postcss: 8.5.26
+      postcss: 8.5.34
       postcss-value-parser: 4.2.0
 
-  postcss-ordered-values@6.0.2(postcss@8.5.26):
+  postcss-ordered-values@6.0.2(postcss@8.5.34):
     dependencies:
-      cssnano-utils: 4.0.2(postcss@8.5.26)
-      postcss: 8.5.26
+      cssnano-utils: 4.0.2(postcss@8.5.34)
+      postcss: 8.5.34
       postcss-value-parser: 4.2.0
 
-  postcss-reduce-initial@6.1.0(postcss@8.5.26):
+  postcss-reduce-initial@6.1.0(postcss@8.5.34):
     dependencies:
       browserslist: 4.29.3
       caniuse-api: 3.0.0
-      postcss: 8.5.26
+      postcss: 8.5.34
 
-  postcss-reduce-transforms@6.0.2(postcss@8.5.26):
+  postcss-reduce-transforms@6.0.2(postcss@8.5.34):
     dependencies:
-      postcss: 8.5.26
+      postcss: 8.5.34
       postcss-value-parser: 4.2.0
 
   postcss-resolve-nested-selector@0.1.7: {}
 
-  postcss-safe-parser@7.1.0(postcss@8.5.26):
+  postcss-safe-parser@7.1.0(postcss@8.5.34):
     dependencies:
-      postcss: 8.5.26
+      postcss: 8.5.34
 
-  postcss-scss@4.0.9(postcss@8.5.26):
+  postcss-scss@4.0.9(postcss@8.5.34):
     dependencies:
-      postcss: 8.5.26
+      postcss: 8.5.34
 
   postcss-selector-parser@6.1.5:
     dependencies:
@@ -10502,24 +10495,24 @@ snapshots:
       cssesc: 3.0.0
       util-deprecate: 1.0.2
 
-  postcss-svgo@6.0.3(postcss@8.5.26):
+  postcss-svgo@6.0.3(postcss@8.5.34):
     dependencies:
-      postcss: 8.5.26
+      postcss: 8.5.34
       postcss-value-parser: 4.2.0
       svgo: 3.3.5
 
-  postcss-unique-selectors@6.0.4(postcss@8.5.26):
+  postcss-unique-selectors@6.0.4(postcss@8.5.34):
     dependencies:
-      postcss: 8.5.26
+      postcss: 8.5.34
       postcss-selector-parser: 6.1.5
 
   postcss-value-parser@4.2.0: {}
 
-  postcss@8.5.26:
+  postcss@8.5.34:
     dependencies:
-      nanoid: 3.3.18
+      nanoid: 3.3.20
       picocolors: 1.1.1
-      source-map-js: 1.2.2
+      source-map-js: 1.3.0
 
   powershell-utils@0.2.1: {}
 
@@ -10576,10 +10569,6 @@ snapshots:
   queue-microtask@1.2.3: {}
 
   quick-lru@4.0.1: {}
-
-  randombytes@2.1.0:
-    dependencies:
-      safe-buffer: 5.2.1
 
   range-parser@1.3.0: {}
 
@@ -10727,7 +10716,7 @@ snapshots:
     dependencies:
       escalade: 3.2.0
       picocolors: 1.1.1
-      postcss: 8.5.26
+      postcss: 8.5.34
       strip-json-comments: 3.1.1
 
   run-applescript@7.1.0: {}
@@ -10771,7 +10760,7 @@ snapshots:
       neo-async: 2.6.2
     optionalDependencies:
       sass: 1.89.2
-      webpack: 5.111.1(cssnano@6.1.2(postcss@8.5.26))(csso@5.0.5)(postcss@8.5.26)(svgo@3.3.5)(webpack-cli@5.1.4)
+      webpack: 5.111.1(cssnano@6.1.2(postcss@8.5.34))(csso@5.0.5)(postcss@8.5.34)(svgo@3.3.5)(webpack-cli@5.1.4)
 
   sass@1.89.2:
     dependencies:
@@ -10833,9 +10822,7 @@ snapshots:
 
   sentry@0.45.0: {}
 
-  serialize-javascript@6.0.2:
-    dependencies:
-      randombytes: 2.1.0
+  serialize-javascript@7.1.4: {}
 
   serve-index@1.9.2(supports-color@10.2.2):
     dependencies:
@@ -10932,8 +10919,6 @@ snapshots:
 
   slash@3.0.0: {}
 
-  slash@4.0.0: {}
-
   slash@5.1.0: {}
 
   slice-ansi@4.0.0:
@@ -10951,12 +10936,14 @@ snapshots:
 
   source-map-js@1.2.2: {}
 
+  source-map-js@1.3.0: {}
+
   source-map-loader@3.0.2(webpack@5.111.1):
     dependencies:
       abab: 2.0.6
       iconv-lite: 0.6.3
       source-map-js: 1.2.2
-      webpack: 5.111.1(cssnano@6.1.2(postcss@8.5.26))(csso@5.0.5)(postcss@8.5.26)(svgo@3.3.5)(webpack-cli@5.1.4)
+      webpack: 5.111.1(cssnano@6.1.2(postcss@8.5.34))(csso@5.0.5)(postcss@8.5.34)(svgo@3.3.5)(webpack-cli@5.1.4)
 
   source-map-support@0.5.21:
     dependencies:
@@ -11102,20 +11089,20 @@ snapshots:
 
   style-search@0.1.0: {}
 
-  stylehacks@6.1.1(postcss@8.5.26):
+  stylehacks@6.1.1(postcss@8.5.34):
     dependencies:
       browserslist: 4.29.3
-      postcss: 8.5.26
+      postcss: 8.5.34
       postcss-selector-parser: 6.1.5
 
-  stylelint-config-recommended-scss@17.0.1(postcss@8.5.26)(stylelint@17.16.0(supports-color@10.2.2)(typescript@6.0.3)):
+  stylelint-config-recommended-scss@17.0.1(postcss@8.5.34)(stylelint@17.16.0(supports-color@10.2.2)(typescript@6.0.3)):
     dependencies:
-      postcss-scss: 4.0.9(postcss@8.5.26)
+      postcss-scss: 4.0.9(postcss@8.5.34)
       stylelint: 17.16.0(supports-color@10.2.2)(typescript@6.0.3)
       stylelint-config-recommended: 18.0.0(stylelint@17.16.0(supports-color@10.2.2)(typescript@6.0.3))
       stylelint-scss: 7.4.0(stylelint@17.16.0(supports-color@10.2.2)(typescript@6.0.3))
     optionalDependencies:
-      postcss: 8.5.26
+      postcss: 8.5.34
 
   stylelint-config-recommended@18.0.0(stylelint@17.16.0(supports-color@10.2.2)(typescript@6.0.3)):
     dependencies:
@@ -11164,8 +11151,8 @@ snapshots:
       micromatch: 4.0.8
       normalize-path: 3.0.0
       picocolors: 1.1.1
-      postcss: 8.5.26
-      postcss-safe-parser: 7.1.0(postcss@8.5.26)
+      postcss: 8.5.34
+      postcss-safe-parser: 7.1.0(postcss@8.5.34)
       postcss-selector-parser: 7.1.7
       postcss-value-parser: 4.2.0
       string-width: 8.3.0
@@ -11229,17 +11216,17 @@ snapshots:
 
   tapable@2.3.3: {}
 
-  terser-webpack-plugin@5.6.1(cssnano@6.1.2(postcss@8.5.26))(csso@5.0.5)(postcss@8.5.26)(webpack@5.111.1):
+  terser-webpack-plugin@5.6.1(cssnano@6.1.2(postcss@8.5.34))(csso@5.0.5)(postcss@8.5.34)(webpack@5.111.1):
     dependencies:
       '@jridgewell/trace-mapping': 0.3.31
       jest-worker: 27.5.1
       schema-utils: 4.5.0
       terser: 5.51.2
-      webpack: 5.111.1(cssnano@6.1.2(postcss@8.5.26))(csso@5.0.5)(postcss@8.5.26)(svgo@3.3.5)(webpack-cli@5.1.4)
+      webpack: 5.111.1(cssnano@6.1.2(postcss@8.5.34))(csso@5.0.5)(postcss@8.5.34)(svgo@3.3.5)(webpack-cli@5.1.4)
     optionalDependencies:
-      cssnano: 6.1.2(postcss@8.5.26)
+      cssnano: 6.1.2(postcss@8.5.34)
       csso: 5.0.5
-      postcss: 8.5.26
+      postcss: 8.5.34
 
   terser@5.51.2:
     dependencies:
@@ -11450,7 +11437,7 @@ snapshots:
       loader-utils: 2.0.4
       mime-types: 2.1.35
       schema-utils: 3.3.0
-      webpack: 5.111.1(cssnano@6.1.2(postcss@8.5.26))(csso@5.0.5)(postcss@8.5.26)(svgo@3.3.5)(webpack-cli@5.1.4)
+      webpack: 5.111.1(cssnano@6.1.2(postcss@8.5.34))(csso@5.0.5)(postcss@8.5.34)(svgo@3.3.5)(webpack-cli@5.1.4)
 
   util-deprecate@1.0.2: {}
 
@@ -11503,7 +11490,7 @@ snapshots:
       import-local: 3.2.0
       interpret: 3.1.1
       rechoir: 0.8.0
-      webpack: 5.111.1(cssnano@6.1.2(postcss@8.5.26))(csso@5.0.5)(postcss@8.5.26)(svgo@3.3.5)(webpack-cli@5.1.4)
+      webpack: 5.111.1(cssnano@6.1.2(postcss@8.5.34))(csso@5.0.5)(postcss@8.5.34)(svgo@3.3.5)(webpack-cli@5.1.4)
       webpack-merge: 5.10.0
     optionalDependencies:
       webpack-bundle-analyzer: 4.10.2
@@ -11516,7 +11503,7 @@ snapshots:
       range-parser: 1.3.0
       schema-utils: 4.5.0
     optionalDependencies:
-      webpack: 5.111.1(cssnano@6.1.2(postcss@8.5.26))(csso@5.0.5)(postcss@8.5.26)(svgo@3.3.5)(webpack-cli@5.1.4)
+      webpack: 5.111.1(cssnano@6.1.2(postcss@8.5.34))(csso@5.0.5)(postcss@8.5.34)(svgo@3.3.5)(webpack-cli@5.1.4)
       ws: 8.22.0
     transitivePeerDependencies:
       - bufferutil
@@ -11549,7 +11536,7 @@ snapshots:
       webpack-dev-middleware: 8.5.0(webpack@5.111.1)
       ws: 8.22.0
     optionalDependencies:
-      webpack: 5.111.1(cssnano@6.1.2(postcss@8.5.26))(csso@5.0.5)(postcss@8.5.26)(svgo@3.3.5)(webpack-cli@5.1.4)
+      webpack: 5.111.1(cssnano@6.1.2(postcss@8.5.34))(csso@5.0.5)(postcss@8.5.34)(svgo@3.3.5)(webpack-cli@5.1.4)
       webpack-cli: 5.1.4(webpack-bundle-analyzer@4.10.2)(webpack-dev-server@6.1.0)(webpack@5.111.1)
     transitivePeerDependencies:
       - bufferutil
@@ -11564,7 +11551,7 @@ snapshots:
 
   webpack-sources@3.5.1: {}
 
-  webpack@5.111.1(cssnano@6.1.2(postcss@8.5.26))(csso@5.0.5)(postcss@8.5.26)(svgo@3.3.5)(webpack-cli@5.1.4):
+  webpack@5.111.1(cssnano@6.1.2(postcss@8.5.34))(csso@5.0.5)(postcss@8.5.34)(svgo@3.3.5)(webpack-cli@5.1.4):
     dependencies:
       '@types/estree': 1.0.9
       '@types/json-schema': 7.0.15
@@ -11578,7 +11565,7 @@ snapshots:
       events: 3.3.0
       graceful-fs: 4.2.11
       mime-db: 1.54.0
-      minimizer-webpack-plugin: 5.13.0(cssnano@6.1.2(postcss@8.5.26))(csso@5.0.5)(postcss@8.5.26)(svgo@3.3.5)(webpack@5.111.1)
+      minimizer-webpack-plugin: 5.13.0(cssnano@6.1.2(postcss@8.5.34))(csso@5.0.5)(postcss@8.5.34)(svgo@3.3.5)(webpack@5.111.1)
       schema-utils: 4.5.0
       tapable: 2.3.3
       watchpack: 2.5.2
