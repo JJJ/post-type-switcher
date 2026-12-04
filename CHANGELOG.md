@@ -3,6 +3,12 @@
 All notable changes to this project will be documented in this file.
 This project adheres to [Semantic Versioning](http://semver.org/).
 
+## 4.1.2
+
+- Restore Attachment as a source post type while keeping it excluded from target lists.
+- Keep WPML attachment switches consistent.
+- Declare compatibility with WordPress 7.2.
+
 ## 4.1.1
 * Restore the Block Editor interface by declaring all required WordPress script dependencies
 
