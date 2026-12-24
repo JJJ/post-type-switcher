@@ -7,8 +7,8 @@
     "url": "git+https://github.com/JJJ/post-type-switcher.git"
   },
   "scripts": {
-    "start": "wp-scripts start",
-    "build": "wp-scripts build && node bin/move-build.mjs",
+    "start": "node bin/build-block.cjs",
+    "build": "node bin/build-block.cjs && node bin/move-build.mjs",
     "build:check": "npm run build && npm run generated:check && git diff --exit-code -- assets/js/block.js assets/js/block.asset.php",
     "generated:check": "node bin/check-generated-assets.mjs"
   },
@@ -23,6 +23,12 @@
   },
   "packageManager": "npm@11.20.0",
   "devDependencies": {
-    "@wordpress/scripts": "^37.3.0"
+    "@babel/core": "^7.29.7",
+    "@wordpress/babel-preset-default": "^10.3.0",
+    "@wordpress/browserslist-config": "^7.3.0",
+    "@wordpress/dependency-extraction-webpack-plugin": "^7.3.0",
+    "babel-loader": "^9.2.1",
+    "terser-webpack-plugin": "^5.6.1",
+    "webpack": "^5.111.1"
   }
 }
