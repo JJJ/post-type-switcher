@@ -23,6 +23,6 @@
   },
   "packageManager": "npm@11.20.0",
   "devDependencies": {
-    "@wordpress/scripts": "^37.3.0"
+    "@wordpress/scripts": "^38.0.1"
   }
 }
